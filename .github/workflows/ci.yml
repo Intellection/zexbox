@@ -19,7 +19,7 @@ jobs:
             otp: 28
             os: ubuntu-22.04
           - elixir: 1.20.5
-            otp: 29.1.2
+            otp: 29.2
             os: ubuntu-24.04
     env:
       MIX_ENV: test
@@ -102,7 +102,7 @@ jobs:
       - uses: erlef/setup-beam@v1
         with:
           elixir-version: 1.20.5
-          otp-version: 29.1.2
+          otp-version: 29.2
       - name: Fetch dependencies
         run: mix deps.get
       - name: Compile
